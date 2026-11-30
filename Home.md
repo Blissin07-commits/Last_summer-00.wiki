@@ -30,4 +30,4 @@ These are all mirroring the exact volumes of Landau’s book. And Volume 11 is f
     Operator Theory & RKHS (Reproducing Kernel Hilbert Space) (My active research field)
     Quantum Number Theory (My active research field)
 
-I hope these books not only help you all, but make you understand that it is worthy enough to work for peace and humanity. (Also this is my solo project of writing so it will take time, but it will happen :)
+I hope these books not only help you all, but also acknowledge that it is worthy enough to work for peace and humanity. (Also this is my solo project of writing so it will take time, but it will happen :)
